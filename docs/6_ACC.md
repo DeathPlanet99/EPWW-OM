@@ -55,6 +55,10 @@ Controllers providing CPDLC put the following information in their controller’
 
 Transfer of control shall take place no sooner than 20 NM or 3000 ft from AoR boundary.
 
+### Coordination initiation
+
+The rules for initiating silent coordination described in [Approach Control Service - Silent coordination](./approach#silent-coordination) apply to ACC units as well.
+
 #### Transfer between LOW / MIDDLE / HIGH sectors
 
 :::warning

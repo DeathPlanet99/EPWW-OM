@@ -105,6 +105,12 @@ Transfer of control shall take place at point and altitude, established for indi
 
 If traffic is transfered according to standard operating procedures, there is no need for extra coordination. Otherwise it should be coordinated with every controller that may be affected with that traffic.
 
+**Coordination initiation**
+
+Silent coordination should be initiated by the unit receiving the aircraft. In justified cases, the transferring unit may initiate the coordination, however this should not be the norm.
+
+All non-standard matters shall be coordinated by voice.
+
 **Transfer of traffic**
 
 Transfer may take place no sooner than 5 minutes before reaching the Area of Responsibility (AoR) boundary (including vertical boundaries). Transfer shall take place at least 1 minute before the aircraft enters AoR of the next controller.

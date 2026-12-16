@@ -6,18 +6,18 @@ slug: /ownerships
 
 # ACC Positions
 
-|Sector|Frequency (MHz)|Sector|Frequency (MHz)|
-|-|-|-|-|
-|ALLFIR LM   (EPWW_ALL_CTR)|125.450|G L   (EPWW_G_CTR)|129.075|
-|ALLFIR H    (EPWW_ALH_CTR)|132.700|JL   (EPWW_J_CTR)|124.625|
-|C L   (EPWW_C_CTR)|133.475|JR LM   (EPWW_JR_CTR)|130.875|
-|D L   (EPWW_D_CTR)|134.225|NE LMH   (EPWW_NE_CTR)|127.450|
-|DB+T LM   (EPWW_DBT_CTR)|127.025|T LM   (EPWW_TM_CTR)|130.625|
-|DBF+G LM   (EPWW_DBF_CTR)|133.180|TC+J LM   (EPWW_TCJ_CTR)|134.875|
-|DT LM   (EPWW_DT_CTR)|128.765|EFIR   (EPWW_E_CTR)|120.950|
-|DTC LMH   (EPWW_DTC_CTR)|125.340|NFIR   (EPWW_N_CTR)|130.675|
-|F L   (EPWW_F_CTR)|124.275|SFIR   (EPWW_S_CTR)|123.625|
-|FG LM   (EPWW_FG_CTR)|124.925|||
+| Sector                     | Frequency (MHz) | Sector                   | Frequency (MHz) |
+| -------------------------- | --------------- | ------------------------ | --------------- |
+| ALLFIR LM   (EPWW_ALL_CTR) | 125.450         | G L   (EPWW_G_CTR)       | 129.075         |
+| ALLFIR H    (EPWW_ALH_CTR) | 132.700         | JL   (EPWW_J_CTR)        | 124.625         |
+| C L   (EPWW_C_CTR)         | 133.475         | JR LM   (EPWW_JR_CTR)    | 130.875         |
+| D L   (EPWW_D_CTR)         | 134.225         | NE LMH   (EPWW_NE_CTR)   | 127.450         |
+| DB+T LM   (EPWW_DBT_CTR)   | 127.025         | T LM   (EPWW_TM_CTR)     | 130.625         |
+| DBF+G LM   (EPWW_DBF_CTR)  | 133.180         | TC+J LM   (EPWW_TCJ_CTR) | 134.875         |
+| DT LM   (EPWW_DT_CTR)      | 128.765         | EFIR   (EPWW_E_CTR)      | 120.950         |
+| DTC LMH   (EPWW_DTC_CTR)   | 125.340         | NFIR   (EPWW_N_CTR)      | 130.675         |
+| F L   (EPWW_F_CTR)         | 124.275         | SFIR   (EPWW_S_CTR)      | 123.625         |
+| FG LM   (EPWW_FG_CTR)      | 124.925         |                          |                 |
 
 Each position AoR is briefly described below and more detabiled ownership can be found [here](https://plvacc.pl/acc-sectors/)
 
@@ -216,104 +216,104 @@ Detailed sector ownerships should be based on below stated precedence rules and 
 
 ## SECTOR LOW
 
-|No.|ACC B LOW|ACC C LOW| ACC D LOW|ACC E LOW|ACC F LOW|
-|-|-|-|-|-|-|
-|1|EPWW_DBT_CTR|EPWW_C_CTR|EPWW_D_CTR|EPWW_NE_CTR|EPWW_F_CTR|
-|2|EPWW_DBF_CTR|EPWW_TCJ_CTR|EPWW_DBT_CTR|EPWW_E_CTR|EPWW_FG_CTR|
-|3|EPWW_N_CTR|EPWW_DTC_CTR|EPWW_DT_CTR|EPWW_S_CTR|EPWW_DBF_CTR|
-|4|EPWW_ALL_CTR|EPWW_S_CTR|EPWW_DTC_CTR|EPWW_N_CTR|EPWW_N_CTR|
-|5|EPWW_ALH_CTR|EPWW_E_CTR|EPWW_DBF_CTR|EPWW_ALL_CTR|EPWW_ALL_CTR|
-|6||EPWW_N_CTR|EPWW_N_CTR|EPWW_ALH_CTR|EPWW_ALH_CTR|
-|7||EPWW_ALL_CTR|EPWW_ALL_CTR|-|-|
-|8||EPWW_ALH_CTR|EPWW_ALH_CTR|-|-|
+| No. | ACC B LOW    | ACC C LOW    | ACC D LOW    | ACC E LOW    | ACC F LOW    |
+| --- | ------------ | ------------ | ------------ | ------------ | ------------ |
+| 1   | EPWW_DBT_CTR | EPWW_C_CTR   | EPWW_D_CTR   | EPWW_NE_CTR  | EPWW_F_CTR   |
+| 2   | EPWW_DBF_CTR | EPWW_TCJ_CTR | EPWW_DBT_CTR | EPWW_E_CTR   | EPWW_FG_CTR  |
+| 3   | EPWW_N_CTR   | EPWW_DTC_CTR | EPWW_DT_CTR  | EPWW_S_CTR   | EPWW_DBF_CTR |
+| 4   | EPWW_ALL_CTR | EPWW_S_CTR   | EPWW_DTC_CTR | EPWW_N_CTR   | EPWW_N_CTR   |
+| 5   | EPWW_ALH_CTR | EPWW_E_CTR   | EPWW_DBF_CTR | EPWW_ALL_CTR | EPWW_ALL_CTR |
+| 6   |              | EPWW_N_CTR   | EPWW_N_CTR   | EPWW_ALH_CTR | EPWW_ALH_CTR |
+| 7   |              | EPWW_ALL_CTR | EPWW_ALL_CTR | -            | -            |
+| 8   |              | EPWW_ALH_CTR | EPWW_ALH_CTR | -            | -            |
 
-|No.|ACC G LOW|ACC J LOW|ACC N LOW|ACC R LOW|ACC T LOW|
-|-|-|-|-|-|-|
-|1|EPWW_G_CTR|EPWW_J_CTR|EPWW_NE_CTR|EPWW_JR_CTR|EPWW_TM_CTR|
-|2|EPWW_FG_CTR|EPWW_JR_CTR|EPWW_N_CTR|EPWW_E_CTR|EPWW_DT_CTR|
-|3|EPWW_N_CTR|EPWW_S_CTR|EPWW_E_CTR|EPWW_S_CTR|EPWW_TCJ_CTR|
-|4|EPWW_DBF_CTR|EPWW_TCJ_CTR|EPWW_ALL_CTR|EPWW_ALL_CTR|EPWW_DTC_CTR|
-|5|EPWW_ALL_CTR|EPWW_E_CTR|EPWW_ALH_CTR|EPWW_ALH_CTR|EPWW_DBT_CTR|
-|6|EPWW_ALH_CTR|EPWW_ALL_CTR|-|-|EPWW_S_CTR|
-|7||EPWW_ALH_CTR|-|-|EPWW_ALL_CTR|
-|8|-|-|-|-|EPWW_ALH_CTR|
+| No. | ACC G LOW    | ACC J LOW    | ACC N LOW    | ACC R LOW    | ACC T LOW    |
+| --- | ------------ | ------------ | ------------ | ------------ | ------------ |
+| 1   | EPWW_G_CTR   | EPWW_J_CTR   | EPWW_NE_CTR  | EPWW_JR_CTR  | EPWW_TM_CTR  |
+| 2   | EPWW_FG_CTR  | EPWW_JR_CTR  | EPWW_N_CTR   | EPWW_E_CTR   | EPWW_DT_CTR  |
+| 3   | EPWW_N_CTR   | EPWW_S_CTR   | EPWW_E_CTR   | EPWW_S_CTR   | EPWW_TCJ_CTR |
+| 4   | EPWW_DBF_CTR | EPWW_TCJ_CTR | EPWW_ALL_CTR | EPWW_ALL_CTR | EPWW_DTC_CTR |
+| 5   | EPWW_ALL_CTR | EPWW_E_CTR   | EPWW_ALH_CTR | EPWW_ALH_CTR | EPWW_DBT_CTR |
+| 6   | EPWW_ALH_CTR | EPWW_ALL_CTR | -            | -            | EPWW_S_CTR   |
+| 7   |              | EPWW_ALH_CTR | -            | -            | EPWW_ALL_CTR |
+| 8   | -            | -            | -            | -            | EPWW_ALH_CTR |
 
 ## SECTOR MID
 
-|No.|ACC B MID|ACC C MID|ACC D MID|ACC E MID|ACC F MID|
-|-|-|-|-|-|-|
-|1|EPWW_DBT_CTR|EPWW_TCJ_CTR|EPWW_DBT_CTR|EPWW_NE_CTR|EPWW_FG_CTR|
-|2|EPWW_DBF_CTR|EPWW_DTC_CTR|EPWW_DT_CTR|EPWW_E_CTR|EPWW_DBF_CTR|
-|3|EPWW_N_CTR|EPWW_S_CTR|EPWW_DTC_CTR|EPWW_S_CTR|EPWW_N_CTR|
-|4|EPWW_ALH_CTR|EPWW_E_CTR|EPWW_DBF_CTR|EPWW_N_CTR|EPWW_ALH_CTR|
-|5|EPWW_ALL_CTR|EPWW_N_CTR|EPWW_N_CTR|EPWW_ALH_CTR|EPWW_F_CTR|
-|6|-|EPWW_ALH_CTR|EPWW_ALH_CTR|EPWW_ALL_CTR|EPWW_ALL_CTR|
-|7|-|EPWW_C_CTR|EPWW_D_CTR|-|-|
-|8|-|EPWW_ALL_CTR|EPWW_ALL_CTR|-|-|
+| No. | ACC B MID    | ACC C MID    | ACC D MID    | ACC E MID    | ACC F MID    |
+| --- | ------------ | ------------ | ------------ | ------------ | ------------ |
+| 1   | EPWW_DBT_CTR | EPWW_TCJ_CTR | EPWW_DBT_CTR | EPWW_NE_CTR  | EPWW_FG_CTR  |
+| 2   | EPWW_DBF_CTR | EPWW_DTC_CTR | EPWW_DT_CTR  | EPWW_E_CTR   | EPWW_DBF_CTR |
+| 3   | EPWW_N_CTR   | EPWW_S_CTR   | EPWW_DTC_CTR | EPWW_S_CTR   | EPWW_N_CTR   |
+| 4   | EPWW_ALH_CTR | EPWW_E_CTR   | EPWW_DBF_CTR | EPWW_N_CTR   | EPWW_ALH_CTR |
+| 5   | EPWW_ALL_CTR | EPWW_N_CTR   | EPWW_N_CTR   | EPWW_ALH_CTR | EPWW_F_CTR   |
+| 6   | -            | EPWW_ALH_CTR | EPWW_ALH_CTR | EPWW_ALL_CTR | EPWW_ALL_CTR |
+| 7   | -            | EPWW_C_CTR   | EPWW_D_CTR   | -            | -            |
+| 8   | -            | EPWW_ALL_CTR | EPWW_ALL_CTR | -            | -            |
 
-|No.|ACC G MID|ACC J MID|ACC N MID|ACC R MID|ACC T MID|
-|-|-|-|-|-|-|
-|1|EPWW_FG_CTR|EPWW_JR_CTR|EPWW_NE_CTR|EPWW_JR_CTR|EPWW_TM_CTR|
-|2|EPWW_N_CTR|EPWW_S_CTR|EPWW_N_CTR|EPWW_E_CTR|EPWW_DT_CTR|
-|3|EPWW_DBF_CTR|EPWW_TCJ_CTR|EPWW_E_CTR|EPWW_S_CTR|EPWW_TCJ_CTR|
-|4|EPWW_ALH_CTR|EPWW_E_FIR|EPWW_ALH_CTR|EPWW_ALH_CTR|EPWW_DTC_CTR|
-|5|EPWW_G_CTR|EPWW_ALH_CTR|EPWW_ALL_CTR|EPWW_ALL_CTR|EPWW_DBT_CTR|
-|6|EPWW_ALL_CTR|EPWW_J_CTR|-|-|EPWW_S_CTR|
-|7|-|EPWW_ALL_CTR|-|-|EPWW_ALH_CTR|
-|8|-|-|-|-|EPWW_ALL_CTR|
+| No. | ACC G MID    | ACC J MID    | ACC N MID    | ACC R MID    | ACC T MID    |
+| --- | ------------ | ------------ | ------------ | ------------ | ------------ |
+| 1   | EPWW_FG_CTR  | EPWW_JR_CTR  | EPWW_NE_CTR  | EPWW_JR_CTR  | EPWW_TM_CTR  |
+| 2   | EPWW_N_CTR   | EPWW_S_CTR   | EPWW_N_CTR   | EPWW_E_CTR   | EPWW_DT_CTR  |
+| 3   | EPWW_DBF_CTR | EPWW_TCJ_CTR | EPWW_E_CTR   | EPWW_S_CTR   | EPWW_TCJ_CTR |
+| 4   | EPWW_ALH_CTR | EPWW_E_FIR   | EPWW_ALH_CTR | EPWW_ALH_CTR | EPWW_DTC_CTR |
+| 5   | EPWW_G_CTR   | EPWW_ALH_CTR | EPWW_ALL_CTR | EPWW_ALL_CTR | EPWW_DBT_CTR |
+| 6   | EPWW_ALL_CTR | EPWW_J_CTR   | -            | -            | EPWW_S_CTR   |
+| 7   | -            | EPWW_ALL_CTR | -            | -            | EPWW_ALH_CTR |
+| 8   | -            | -            | -            | -            | EPWW_ALL_CTR |
 
 ## SECTOR HIGH
 
-|No.|ACC B HIGH|ACC C HIGH|ACC D HIGH|ACC E HIGH|ACC F HIGH|
-|-|-|-|-|-|-|
-|1|EPWW_N_CTR|EPWW_DTC_CTR|EPWW_DTC_CTR|EPWW_NE_CTR|EPWW_N_CTR|
-|2|EPWW_ALH_CTR|EPWW_S_CTR|EPWW_N_CTR|EPWW_E_CTR|EPWW_ALH_CTR|
-|3|EPWW_DBT_CTR|EPWW_E_CTR|EPWW_DBF_CTR|EPWW_S_CTR|EPWW_FG_CTR|
-|4|EPWW_DBF_CTR|EPWW_N_CTR|EPWW_ALH_CTR|EPWW_N_CTR|EPWW_DBF_CTR|
-|5|EPWW_ALL_CTR|EPWW_ALH_CTR|EPWW_DT_CTR|EPWW_ALH_CTR|EPWW_F_CTR|
-|6|-|EPWW_TCJ_CTR|EPWW_DBT_CTR|EPWW_ALL_CTR|EPWW_ALL_CTR|
-|7|-|EPWW_C_CTR|EPWW_D_CTR|-|-|
-|8|-|EPWW_ALL_CTR|EPWW_ALL_CTR|-|-|
+| No. | ACC B HIGH   | ACC C HIGH   | ACC D HIGH   | ACC E HIGH   | ACC F HIGH   |
+| --- | ------------ | ------------ | ------------ | ------------ | ------------ |
+| 1   | EPWW_N_CTR   | EPWW_DTC_CTR | EPWW_DTC_CTR | EPWW_NE_CTR  | EPWW_N_CTR   |
+| 2   | EPWW_ALH_CTR | EPWW_S_CTR   | EPWW_N_CTR   | EPWW_E_CTR   | EPWW_ALH_CTR |
+| 3   | EPWW_DBT_CTR | EPWW_E_CTR   | EPWW_DBF_CTR | EPWW_S_CTR   | EPWW_FG_CTR  |
+| 4   | EPWW_DBF_CTR | EPWW_N_CTR   | EPWW_ALH_CTR | EPWW_N_CTR   | EPWW_DBF_CTR |
+| 5   | EPWW_ALL_CTR | EPWW_ALH_CTR | EPWW_DT_CTR  | EPWW_ALH_CTR | EPWW_F_CTR   |
+| 6   | -            | EPWW_TCJ_CTR | EPWW_DBT_CTR | EPWW_ALL_CTR | EPWW_ALL_CTR |
+| 7   | -            | EPWW_C_CTR   | EPWW_D_CTR   | -            | -            |
+| 8   | -            | EPWW_ALL_CTR | EPWW_ALL_CTR | -            | -            |
 
-|No.|ACC G HIGH|ACC J HIGH|ACC N HIGH|ACC R HIGH|ACC T HIGH|
-|-|-|-|-|-|-|
-|1|EPWW_N_CTR|EPWW_S_CTR|EPWW_NE_CTR|EPWW_E_CTR|EPWW_DTC_CTR|
-|2|EPWW_ALH_CTR|EPWW_E_CTR|EPWW_N_CTR|EPWW_S_CTR|EPWW_S_CTR|
-|3|EPWW_FG_CTR|EPWW_ALH_CTR|EPWW_E_CTR|EPWW_ALH_CTR|EPWW_ALH_CTR|
-|4|EPWW_DBF_CTR|EPWW_JR_CTR|EPWW_ALH_CTR|EPWW_JR_CTR|EPWW_TCJ_CTR|
-|5|EPWW_G_CTR|EPWW_TCJ_CTR|EPWW_ALL_CTR|EPWW_ALL_CTR|EPWW_DT_CTR|
-|6|EPWW_ALL_CTR|EPWW_J_CTR|-|-|EPWW_TM_CTR|
-|7|-|EPWW_ALL_CTR|-|-|EPWW_DBT_CTR|
-|8|-|-|-|-|EPWW_ALL_CTR|
+| No. | ACC G HIGH   | ACC J HIGH   | ACC N HIGH   | ACC R HIGH   | ACC T HIGH   |
+| --- | ------------ | ------------ | ------------ | ------------ | ------------ |
+| 1   | EPWW_N_CTR   | EPWW_S_CTR   | EPWW_NE_CTR  | EPWW_E_CTR   | EPWW_DTC_CTR |
+| 2   | EPWW_ALH_CTR | EPWW_E_CTR   | EPWW_N_CTR   | EPWW_S_CTR   | EPWW_S_CTR   |
+| 3   | EPWW_FG_CTR  | EPWW_ALH_CTR | EPWW_E_CTR   | EPWW_ALH_CTR | EPWW_ALH_CTR |
+| 4   | EPWW_DBF_CTR | EPWW_JR_CTR  | EPWW_ALH_CTR | EPWW_JR_CTR  | EPWW_TCJ_CTR |
+| 5   | EPWW_G_CTR   | EPWW_TCJ_CTR | EPWW_ALL_CTR | EPWW_ALL_CTR | EPWW_DT_CTR  |
+| 6   | EPWW_ALL_CTR | EPWW_J_CTR   | -            | -            | EPWW_TM_CTR  |
+| 7   | -            | EPWW_ALL_CTR | -            | -            | EPWW_DBT_CTR |
+| 8   | -            | -            | -            | -            | EPWW_ALL_CTR |
 
 ## TMA topdown rules
 
-|No.|TMA Warszawa|TMA Gdańsk|TMA Poznań N|TMA Poznań S|
-|-|-|-|-|-|
-|1|EPWW_C_CTR|EPWW_G_CTR|EPWW_D_CTR|EPWW_TM_CTR|
-|2|EPWW_NE_CTR|EPWW_FG_CTR|EPWW_DBT_CTR|EPWW_DT_CTR|
-|3|EPWW_TCJ_CTR|EPWW_N_CTR|EPWW_DT_CTR|EPWW_TCJ_CTR|
-|4|EPWW_DTC_CTR|EPWW_DBF_CTR|EPWW_DTC_CTR|EPWW_DTC_CTR|
-|5|EPWW_S_CTR|EPWW_ALL_CTR|EPWW_DBF_CTR|EPWW_DBT_CTR|
-|6|EPWW_E_CTR|EPWW_ALH_CTR|EPWW_ALL_CTR|EPWW_S_CTR|
-|7|EPWW_N_CTR|-|EPWW_N_CTR|EPWW_ALL_CTR|
-|8|EPWW_ALL_CTR|-|EPWW_ALH_CTR|EPWW_ALH_CTR|
-|9|EPWW_ALH_CTR|-|-|-|
+| No. | TMA Warszawa | TMA Gdańsk   | TMA Poznań N | TMA Poznań S |
+| --- | ------------ | ------------ | ------------ | ------------ |
+| 1   | EPWW_C_CTR   | EPWW_G_CTR   | EPWW_D_CTR   | EPWW_TM_CTR  |
+| 2   | EPWW_NE_CTR  | EPWW_FG_CTR  | EPWW_DBT_CTR | EPWW_DT_CTR  |
+| 3   | EPWW_TCJ_CTR | EPWW_N_CTR   | EPWW_DT_CTR  | EPWW_TCJ_CTR |
+| 4   | EPWW_DTC_CTR | EPWW_DBF_CTR | EPWW_DTC_CTR | EPWW_DTC_CTR |
+| 5   | EPWW_S_CTR   | EPWW_ALL_CTR | EPWW_DBF_CTR | EPWW_DBT_CTR |
+| 6   | EPWW_E_CTR   | EPWW_ALH_CTR | EPWW_ALL_CTR | EPWW_S_CTR   |
+| 7   | EPWW_N_CTR   | -            | EPWW_N_CTR   | EPWW_ALL_CTR |
+| 8   | EPWW_ALL_CTR | -            | EPWW_ALH_CTR | EPWW_ALH_CTR |
+| 9   | EPWW_ALH_CTR | -            | -            | -            |
 
-|No.|TMA Kraków|TMA Szczecin|TMA Mazury|TMA Lublin|
-|-|-|-|-|-|
-|1|EPWW_J_CTR|EPWW_DBT_CTR|EPWW_NE_CTR|EPWW_JR_CTR|
-|2|EPWW_JR_CTR|EPWW_DBF_CTR|EPWW_N_CTR|EPWW_E_CTR|
-|3|EPWW_S_CTR|EPWW_N_CTR|EPWW_E_CTR|EPWW_S_CTR|
-|4|EPWW_TCJ_CTR|EPWW_ALL_CTR|EPWW_ALL_CTR|EPWW_ALL_CTR|
-|5|EPWW_E_CTR|EPWW_ALH_CTR|EPWW_ALH_CTR|EPWW_ALH_CTR|
-|6|EPWW_ALL_CTR|-|-|-|
-|7|EPWW_ALH_CTR|-|-|-|
+| No. | TMA Kraków   | TMA Szczecin | TMA Mazury   | TMA Lublin   |
+| --- | ------------ | ------------ | ------------ | ------------ |
+| 1   | EPWW_J_CTR   | EPWW_DBT_CTR | EPWW_NE_CTR  | EPWW_JR_CTR  |
+| 2   | EPWW_JR_CTR  | EPWW_DBF_CTR | EPWW_N_CTR   | EPWW_E_CTR   |
+| 3   | EPWW_S_CTR   | EPWW_N_CTR   | EPWW_E_CTR   | EPWW_S_CTR   |
+| 4   | EPWW_TCJ_CTR | EPWW_ALL_CTR | EPWW_ALL_CTR | EPWW_ALL_CTR |
+| 5   | EPWW_E_CTR   | EPWW_ALH_CTR | EPWW_ALH_CTR | EPWW_ALH_CTR |
+| 6   | EPWW_ALL_CTR | -            | -            | -            |
+| 7   | EPWW_ALH_CTR | -            | -            | -            |
 
-|No.|TMA Rzeszów|
-|-|-|
-|1|EPWW_JR_CTR|
-|2|EPWW_E_CTR|
-|3|EPWW_S_CTR|
-|4|EPWW_ALL_CTR|
-|5|EPWW_ALH_CTR|
+| No. | TMA Rzeszów  |
+| --- | ------------ |
+| 1   | EPWW_JR_CTR  |
+| 2   | EPWW_E_CTR   |
+| 3   | EPWW_S_CTR   |
+| 4   | EPWW_ALL_CTR |
+| 5   | EPWW_ALH_CTR |

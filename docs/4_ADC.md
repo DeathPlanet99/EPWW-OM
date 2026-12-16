@@ -229,3 +229,15 @@ DEL / GND / TWR controllers shall update the ground state of the flight accordin
 **SHOW status**
 
 The SHOW status is not meant to indicate that the flight has received its ATC clearance - the clearance flag shall be used for this purpose. The SHOW status shall be set when the flight is released by DEL for push and start. It helps to keep the scope clean and to keep an eye on the ground operations.
+
+## XPGuard
+
+[XPGuard](https://xpguard.net/) is a EuroScope plug-in used to control aerodrome lighting, including stop bars, which are synchronised with the pilots' simulators. The plug-in is already included in the EPWW Controller Package and does not require installation - it only needs to be configured.
+
+The use of XPGuard is:
+- **mandatory** for GND and TWR controllers,
+- **optional, but encouraged** for controllers providing top-down coverage of GND and/or TWR positions.
+
+**Stop bars**
+
+Stop bars shall be switched on at least when Low Visibility Procedures (LVP) are in force.

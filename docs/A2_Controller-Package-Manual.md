@@ -646,10 +646,63 @@ Controllers shall use one of the following applications for voice communication 
 
 ### Controller-to-controller communication
 
-Controllers shall use [VACS](https://vacs.network/) as the primary means of voice communication and verbal operational coordination between ATC positions within Polish VACC.
+[VACS](https://vacs.network/) (Voice Communication System) is used for verbal operational coordination between ATC units within Polish VACC. The requirements below ensure that every ATC unit can always be reached via VACS for inter-unit coordination.
 
-Controllers shall ensure that VACS is properly configured and operational before commencing the provision of air traffic services and shall remain connected and available to receive coordination calls throughout their ATC session.
+For the purpose of this section, an aerodrome unit comprises the DEL, GND and TWR positions of a single aerodrome. Radar units comprise APP and ACC positions.
 
-In the event of VACS unavailability or technical failure, alternative means of communication shall be used to ensure continuity of operational coordination.
+#### Coordination within a unit or operations room
 
-The mandatory use of VACS does not supersede established silent coordination procedures or modify coordination requirements specified in this Operations Manual or applicable Letters of Agreement.
+The use of VACS is not mandatory for coordination between:
+
+- positions of the same aerodrome unit (DEL – GND – TWR),
+- controllers working in the same operations room, i.e.:
+    - controllers of the same tower,
+    - controllers of the same approach control unit,
+    - the Planning Controller and the Executive Controller of the same sector (each PC – EC pair).
+
+Such controllers may coordinate using any suitable means agreed between them.
+
+#### Aerodrome units (DEL, GND, TWR)
+
+Within each aerodrome unit:
+
+- **TWR** – at least one TWR controller of the unit shall be connected to VACS throughout their entire ATC session and shall remain available to receive incoming coordination calls.
+- **DEL and GND** – controllers are not required to be connected to VACS while a TWR controller of the unit is online. However, when a TWR controller of the same unit is connected to VACS, DEL and GND controllers are encouraged to connect as well.
+
+If no TWR controller of the unit is online, the requirement passes top-down: the GND controller shall be connected to VACS or, if no GND controller is online, the DEL controller.
+
+#### Radar units (APP, ACC)
+
+All APP and ACC controllers shall:
+
+- have VACS installed, properly configured and operational before commencing the provision of air traffic services,
+- remain connected to VACS throughout their entire ATC session,
+- use VACS as the primary means of verbal operational coordination with other Polish VACC controllers, except for coordination within the same operations room (see above),
+- ensure that they remain available to receive incoming coordination calls.
+
+:::warning
+The exemption for coordination within the same operations room applies only to the means of coordination, not to the connection requirement. **Every APP and ACC controller, including both the Planning Controller and the Executive Controller of each sector, shall be individually connected to VACS throughout their entire ATC session.**
+:::
+
+#### Summary of requirements
+
+| Position  | VACS connection                                      | Remarks                                                                                                                                       |
+| --------- | ---------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
+| DEL / GND | Optional (encouraged); mandatory if no TWR is online | Recommended whenever a TWR controller of the same unit is connected to VACS. If no TWR is online, the requirement passes to GND, then to DEL. |
+| TWR       | Mandatory                                            | Throughout the entire ATC session.                                                                                                            |
+| APP       | Mandatory                                            | Throughout the entire ATC session.                                                                                                            |
+| ACC       | Mandatory                                            | Throughout the entire ATC session.                                                                                                            |
+
+The use of VACS does not supersede established silent coordination procedures or modify coordination requirements specified in this Operations Manual or applicable Letters of Agreement.
+
+#### Contingency procedures
+
+In the event of VACS unavailability or technical failure, controllers shall use alternative communication methods (Discord, text) to ensure continuity of operational coordination.
+
+Alternative communication tools shall not routinely replace VACS where the system is available and operational.
+
+#### Resources
+
+- Download: [https://vacs.network/](https://vacs.network/)
+- Documentation: [https://docs.vacs.network/](https://docs.vacs.network/)
+- VACS mini: [https://github.com/ThaweK/minivacs/](https://github.com/ThaweK/minivacs/)

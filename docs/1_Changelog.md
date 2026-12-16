@@ -11,9 +11,20 @@ slug: /changelog
 | 2609/1        | Initial release on web                                                                                                                                                                                                                                                              | Karol - ACCPL1; Mateusz - ACCPL30 | 03.09.2026 |
 | 2610/1        | Update according with AIRAC 2610 changes                                                                                                                                                                                                                                            | Mateusz - ACCPL30                 | 01.10.2026 |
 | 2612/1        | TWR EPKK - clarified engine run-up rules                                                                                                                                                                                                                                            | Dawid - ACCPL5                    | 26.11.2026 |
-| 2613/1        | TWR SUR identification and transfer rules, Inter-ACC coordination procedures, Mandatory VCS, EPWA LVO and removed information concerning only the pilot, Altimeter setting procedure, Traffic priority, EPMO non-standard departures, IFR training flights during top-down coverage of procedural control, Ground state usage and SHOW status, Silent coordination initiation | Dawid - ACCPL5                    | 24.12.2026 |
+| 2613/1        | TWR SUR identification and transfer rules, Inter-ACC coordination procedures, Mandatory VCS, EPWA LVO and removed information concerning only the pilot, Altimeter setting procedure, Traffic priority, EPMO non-standard departures, IFR training flights during top-down coverage of procedural control, Ground state usage and SHOW status, Silent coordination initiation, EPWA aerodrome procedures refinement, VACS connection requirements and contingency procedures | Dawid - ACCPL5                    | 24.12.2026 |
 
 ## 2609/1
 
 - Current OM moved to Docusaurus
 - All procedures applicable on VATSIM network are included in the document. There is no need to compare both OM and AIP data.
+
+## 2613/1
+
+- **Airspace** – Altimeter setting procedure (TA 6500 ft, transition level, QNH reference aerodromes per TMA); Traffic priority (priority order, arrivals vs departures, departure sequencing, simulated emergencies).
+- **ADC** – VFR identification and acceptance of transfers on final by TWRs with surveillance; Ground state usage and SHOW status.
+- **APC** – IFR training flights during top-down coverage of procedural control; Silent coordination initiation by the receiving unit, non-standard matters coordinated by voice; HAND OFF/ACCEPT procedure for transfers on final to TWR with surveillance.
+- **ACC** – Coordination between ACC sectors: transfer of control, coordination initiation, transfer between LOW / MIDDLE / HIGH sectors (XFL), arrivals to FIR EPWW, shortcut coordination.
+- **EPWA** – Removed information concerning only the pilot; LVO updated (line-up taxiways, taxiways unavailable for arrivals, landings on RWY 11 and 33 only).
+- **EPMO** – Non-standard departures (runway heading, climb 4000 ft) after coordination with APP Warszawa.
+- **Controller Package Manual** – Mandatory voice communication software (AFV / TrackAudio, VACS connection requirements and contingency procedures).
+- Editorial: tables reformatted, heading levels corrected.

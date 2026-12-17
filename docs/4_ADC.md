@@ -209,7 +209,7 @@ During silent coordination, departures of aircraft with comparable performance, 
 
 The time restriction above applies only to aircraft that will enter the APP area of responsibility.
 
-Local exceptions to this rule are described in the aerodrome procedures (e.g. [EPWA](/epwa)).
+Local exceptions to this rule are described in the aerodrome procedures (e.g. [EPWA](./epwa)).
 
 In all other cases voice coordination is required.
 

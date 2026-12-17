@@ -203,6 +203,20 @@ The use of such clearances can be conducted through appropriate software (EuroSc
 
 ` CLD (time) (date) (departure airport) PDC (number) (callsign) CLRD TO (destination) OFF (runway) VIA (departure instruction) SQUAWK (squawk code) NEXT FREQ (next frequency) (atis) SID INITIAL CLIMB ALTITUDE (initial climb) AIRBORNE FREQUENCY (departure frequency) (remarks) `
 
+## Silent coordination with APP
+
+During silent coordination, departures of aircraft with comparable performance, or departures of a slower aircraft following a faster one, shall take place no more frequently than every 2 minutes.
+
+The time restriction above applies only to aircraft that will enter the APP area of responsibility.
+
+Local exceptions to this rule are described in the aerodrome procedures (e.g. [EPWA](/epwa)).
+
+In all other cases voice coordination is required.
+
+Silent coordination is suspended in case of MSSR and PSR radar failure or maintenance, and on request of APP or TWR.
+
+The TWR controller is responsible for ensuring separation of the departing aircraft from landing aircraft and from aircraft within the TWR area of responsibility.
+
 ## Ground state
 
 The Ground state field of the EuroScope lists is used to indicate the current phase of ground operations of the flight. The Ground state menu includes the default and custom ground states:

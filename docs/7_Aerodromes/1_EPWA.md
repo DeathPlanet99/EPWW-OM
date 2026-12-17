@@ -78,6 +78,20 @@ If conditions are met, runway reduced separation minima (RRSM) should be applied
 
 Departures and arrivals of helicopters can be performed from intersection of taxiway D and S3 with runway 33 or intersection of taxiway D with runway 11.
 
+### Silent coordination with APP Warszawa
+
+Silent coordination is the basic method of cooperation between Okęcie TWR and APP Warszawa, provided that the distance between aircraft flying RNAV SIDs at the moment of transfer of control is:
+- 3 NM - between aircraft on different SIDs,
+- 4 NM - between other aircraft,
+
+and the distance is not decreasing.
+
+As an exception to the general rule, Okęcie TWR is not required to keep the 2-minute interval between departures during silent coordination. Instead, the TWR controller uses the surveillance system to monitor the tracks of departing aircraft.
+
+When a faster aircraft departs behind a slower one, in order to minimise delays and maintain an efficient traffic flow, the TWR controller may restrict the initial climb of the faster aircraft to maintain the vertical separation minimum, adequately to the position and altitude of the preceding slower aircraft. In such case the TWR controller shall immediately inform APP LOW (AWA).
+
+The TWR controller is responsible for maintaining the conditions described above.
+
 ### Datalink clearance
 
 In addition to clearances issued via radio, ATS has an option to issue ATC clearance via Datalink Departure Clearance (DCL).

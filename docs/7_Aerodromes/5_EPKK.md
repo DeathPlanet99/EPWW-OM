@@ -93,7 +93,7 @@ Between 2100-0500 (2000-0400) UTC* engine tests are completely prohibited at the
 ### Aircraft DE-ICING
 
 De-icing of aircraft ICAO Code A, B and C is designated on stands 22 and 26-30.
-De-icinf of aircraft ICAO Code D and E is possible on TWY W1.
+De-icing of aircraft ICAO Code D and E is possible on TWY W1.
 
 Crews requiring de-icing, should report that request prior to startup or pushback clearance.
 

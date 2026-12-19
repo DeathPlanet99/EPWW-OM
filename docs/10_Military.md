@@ -22,7 +22,7 @@ In the absence of military ATC services, MCTR and MTMA are downgraded to uncontr
 
 **Departure and arrival at a military airport**
 
-Aircraft conducting GAT flights should use the appropriate entry/exit fixespublished in the SID/STAR procedures. If these are unavailable, any fix within a 50 NM radius from the ARP may be used. The selected exit fix should allow a seamless transition into the flight route without additional maneuvers.
+Aircraft conducting GAT flights should use the appropriate entry/exit fixes published in the SID/STAR procedures. If these are unavailable, any fix within a 50 NM radius from the ARP may be used. The selected exit fix should allow a seamless transition into the flight route without additional maneuvers.
 
 When using FRA, the entry/exit point should be any FRA INTERMEDIATE point within a 50 NM radius from the ARP.
 
